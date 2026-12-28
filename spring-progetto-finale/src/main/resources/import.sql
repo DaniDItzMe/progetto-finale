@@ -42,5 +42,5 @@ INSERT INTO consoles (name, description, price) VALUES ('PlayStation 3', 'Sony h
 INSERT INTO consoles (name, description, price) VALUES ('Xbox 360', 'Microsoft home console with a large game library, online multiplayer capabilities and digital entertainment services.', 179.99);
 INSERT INTO roles (name) VALUES ("ADMIN");
 INSERT INTO roles (name) VALUES ("USER");
-INSERT INTO users (username, password, role_id) VALUES ("daniele", "{noop}123456", 1);
-INSERT INTO users (username, password, role_id) VALUES ("danieleUser", "{noop}1234567890", 2);
+INSERT INTO users (username, password, role_id) VALUES ("admin", "{noop}123456", 1);
+INSERT INTO users (username, password, role_id) VALUES ("user", "{noop}1234567890", 2);
